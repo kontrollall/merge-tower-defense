@@ -1,0 +1,44 @@
+local Library = loadstring(Game:HttpGet("https://raw.githubusercontent.com/bloodball/-back-ups-for-libs/main/wizard"))()
+local Window = Library:NewWindow("Script")
+ 
+local Tab = Window:NewSection("Credits: TGMANKASKE")
+
+Tab:CreateToggle("Auto Collect", function(no)
+_G.Getsd = no
+while _G.Getsd== true do
+    wait() 
+
+for i = 1, 20 do
+	local args = {
+		i,
+		vector.create(-366.75299072265625, -3.2372076511383057, 1.0171990394592285)
+	}
+	game:GetService("ReplicatedStorage"):WaitForChild("Signals"):WaitForChild("RemoteEvents"):WaitForChild("GetWoolRemote"):FireServer(unpack(args))
+end
+
+end
+end)
+
+Tab:CreateToggle("Auto Sell", function(no)
+_G.Gets = no
+while _G.Gets== true do
+    wait() 
+
+game:GetService("ReplicatedStorage"):WaitForChild("Signals"):WaitForChild("RemoteEvents"):WaitForChild("PutRemote"):FireServer()
+
+end
+end)
+
+local Tab = Window:NewSection("Links")
+
+Tab:CreateButton("Discord GP", function()
+
+  setclipboard('https://discord.gg/esYJzYnsfC')
+
+end)
+                     
+Tab:CreateButton("Youtube CH", function()
+
+  setclipboard('https://www.youtube.com/@TGMANKASKE')
+
+end)
